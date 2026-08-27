@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Airacle logo">
+  <defs>
+    <linearGradient id="airacle-v5-blue" x1="43" y1="9" x2="86" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2FD4FF"/>
+      <stop offset="0.5" stop-color="#0C8FFF"/>
+      <stop offset="1" stop-color="#075CFF"/>
+    </linearGradient>
+    <filter id="airacle-v5-shadow" x="-18%" y="-18%" width="136%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#005CFF" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <path d="M13.7 91.5 49.3 20.4c6.2-12.4 23.9-12.4 30.1 0l35.6 71.1c6.8 13.6-6.6 28.3-20.8 22.8l-12.9-5c-10.9-4.2-23.1-4.2-34 0l-12.8 5c-14.2 5.5-27.6-9.2-20.8-22.8Z" fill="url(#airacle-v5-blue)" filter="url(#airacle-v5-shadow)"/>
+  <path d="M47.2 75.1 59.4 48.7c2-4.4 8.2-4.4 10.2 0l12.2 26.4c1.9 4.1-1.2 8.7-5.7 8.5l-11.8-.6-11.5.6c-4.5.2-7.5-4.4-5.6-8.5Z" fill="#071326"/>
+</svg>
